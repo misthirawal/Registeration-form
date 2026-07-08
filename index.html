@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registeration Form</title>
+    <style>
+        .form
+        {
+            display:grid;
+            grid-template-columns: 1 fr,1 fr;
+        }
+        #grid_make
+        {
+            display: grid;
+            grid-template-columns: 1 fr, 1 fr;
+        }
+    </style>
+</head>
+<body>
+    <form class="form" border="0px solid black" style="background-color: grey;">
+        <table>
+            <tr>
+                <td>
+                    <label>First name:
+                    </label>
+                    <input type="text" name="1stname">
+
+                </td>
+                <td>
+                    <label>Last Name:</label>
+                    <input type="text" name="2ndname">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>College ID:</label>
+                    <input type="number" name="id">
+                </td>
+                <td>
+                    <label>Email:
+                    </label>
+                    <input type="email" name="email">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Phone:
+                    <input type="tel" name="no" pattern="[0-9]{10}" placeholder="10 digit mobile number">
+                </td>
+                <td>
+                    Department/Branch:
+                    <input type="text" name="department">
+                </td>
+            </tr>
+        <tr>
+            <td>
+                <h5>YEAR OF STUDY:</h5>
+                <input type="button" value="1st" name="year">
+                <input type="button" value="2nd">
+                <input type="button" value="3rd">
+                <input type="button" value="4th">
+                <input type="button" value="other">
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <h5>PREFERRED CONTACT METHOD:</h5>
+                <input type="button" value="whatsapp" style="border: 2px solid black; border-radius: 25px;" name="contact_method">
+                <input type="button" value="email" style="border: 2px solid black; border-radius: 25px;">
+                <input type="button" value="discord" style="border: 2px solid black; border-radius: 25px;">
+            </td>
+        </tr>
+        </table>
+        <h5>MEMBER HANDLE:</h5>
+        <input type="text" style=margin-left:24px;margin-right:24px>
+        <label>LINKS:</label>
+                <table id="grid_make">
+                    <tr>
+                        <td>
+                            <label>github
+                            </label>
+                            <input type="text" name="github_link" placeholder="https://github.com/handle">
+                            <label>LinkedIN:</label>
+                            <input type="text" name="linkedIn" placeholder="https://linkedin.com/in/you">
+                        </td>
+                    </tr>
+                </table>
+    </form>
+    
+</body>
+</html>
