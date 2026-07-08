@@ -4,18 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registeration Form</title>
-    <style>
-        .form
-        {
-            display:grid;
-            grid-template-columns: 1 fr,1 fr;
-        }
-        #grid_make
-        {
-            display: grid;
-            grid-template-columns: 1 fr, 1 fr;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <form class="form" border="0px solid black" style="background-color: grey;">
@@ -76,7 +65,7 @@
         <h5>MEMBER HANDLE:</h5>
         <input type="text" style=margin-left:24px;margin-right:24px>
         <label>LINKS:</label>
-                <table id="grid_make">
+                <table>
                     <tr>
                         <td>
                             <label>github
@@ -87,6 +76,49 @@
                         </td>
                     </tr>
                 </table>
+                <h5>CURRENT LINUX EXPERIENCE:</h5>
+                <div style="display: grid; grid-template-columns: 1 fr,1fr;">
+                <span class="current_linux_experience">
+                    <input type="radio" name="linux_experience">New to Linux
+                </span>
+                <span class="current_linux_experience">
+                    <input type="radio" name="linux_experience">Comfortable with Basics
+                </span>
+                <span class="current_linux_experience">
+                    <input type="radio" name="linux_experience">Regular user/Self-hosts
+                </span>
+                <span class="current_linux_experience">
+                    <input type="radio" name="linux_experience">Sysadmin-level
+                </span>
+                </div>
+                <h5>AREAS OF INTEREST:</h5>
+                <div id="AREAS_OF_INTEREST">
+                    <span>
+                        <input type="checkbox" name="checkbox">Linux Administration
+                    </span>
+                    <span>
+                        <input type="checkbox" name="checkbox">RHCSA/RHCE PREP
+                    </span>
+                    <span>
+                        <input type="checkbox" name="checkbox">Open Source Contribution
+                    </span>
+                    <span>
+                        <input type="checkbox" name="checkbox">DevOps & Automation
+                    </span>
+                    <span>
+                        <input type="checkbox" name="checkbox">Cloud & Containers
+                    </span>
+                    <span>
+                        <input type="checkbox" name="checkbox">Kernel /Systems Programming 
+                    </span>
+                </div>
+                <div id="reason_of_joining">
+                    <h5>
+                        Why do you want to join?
+                    </h5>
+                    <textarea style="background-color:antiquewhite" placeholder="a few sentences is fine.."></textarea>
+                </div>
+                <button type="submit" style="border-radius: 50px;">submit </button>
     </form>
     
 </body>

@@ -1,0 +1,17 @@
+.form
+        {
+            display:grid;
+            grid-template-columns: 1 fr,1 fr;
+        }
+        .current_linux_experience
+        {
+            border: 2px solid darkgray;
+            border-radius: 25px;
+            display: flex;
+            flex-direction: row;
+        }
+        #AREAS_OF_INTEREST
+        {display: grid;
+        grid-template-columns: 1fr,1fr;
+        grid-template-rows: 60 px,auto;
+        }
